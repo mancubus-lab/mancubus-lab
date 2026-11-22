@@ -32,21 +32,23 @@ A dragon-themed snake arcade game for Android and WebGL. Play Classic or a 10-le
 </td>
 <td width="50%" valign="top">
 
-### Fluppy Bird
+### Reed Glider
 
-<a href="https://github.com/mancubus-lab/fluppy-bird-unity"><img src="assets/fluppy-bird.png" alt="Fluppy Bird gameplay in the HTML5 browser fallback" width="100%"></a>
+<a href="https://mancubus-lab.com/games/reed-glider/"><img src="assets/reed-glider.jpg" alt="Reed Glider: a round orange glider flying between green reeds over pastel hills" width="100%"></a>
 
-A colorful arcade project with ten difficulty levels, saved best scores, and keyboard, mouse, and touch controls.
+A one-button arcade game: tap to glide between swaying reeds and catch the sparks. Ten levels with their own palettes, up to three stars each, and an endless run. Every sprite and sound is generated in code.
 
-**Unity · C# · WebGL / HTML5 fallback**
+**Unity · C# · WebGL · Procedural 2D**
 
-[Source code](https://github.com/mancubus-lab/fluppy-bird-unity) · [Run locally](https://github.com/mancubus-lab/fluppy-bird-unity#run-locally)
+**Status:** playable in desktop and mobile browsers.
+
+[Play in browser](https://mancubus-lab.com/games/reed-glider/)
 
 </td>
 </tr>
 </table>
 
-<sub>Previews captured from local builds. Ember Dragon shows the refreshed WebGL campaign on September 25, 2026. Fluppy Bird shows the HTML5 fallback. Public browser demos are not available yet.</sub>
+<sub>Ember Dragon preview shows the WebGL campaign on September 25, 2026. Reed Glider preview is taken from the live browser build.</sub>
 
 ## In the lab
 
