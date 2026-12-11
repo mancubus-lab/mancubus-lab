@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-<p align="center"><strong>Small games. Playful experiments.</strong><br>
+<p align="center"><strong>Small games and useful tools, built fast and improved often.</strong><br>
 Browser games made with Unity and C#, and a few small tools that solve real problems.</p>
 
 <p align="center"><a href="https://mancubus-lab.com/games/"><strong>Play all games at mancubus-lab.com</strong></a></p>
