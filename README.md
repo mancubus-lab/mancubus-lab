@@ -78,8 +78,8 @@ A dragon-themed snake: eat pearls, build combos and dash before your fire runs o
 
 ## Tools
 
-- **[VPN Launcher](https://mancubus-lab.com/vpn-launcher/)**: one-click OpenVPN connections with one-time codes, several VPNs at once, from the Windows tray. [Releases](https://github.com/mancubus-lab/vpn-launcher-releases/releases)
-- **TriggyApp**: a lightweight Android app that forwards filtered SMS and notifications to Telegram. [Signed releases](https://github.com/mancubus-lab/triggy-releases/releases)
+- **[VPN Launcher](https://mancubus-lab.com/vpn-launcher/)**: one-click OpenVPN connections with one-time codes, several VPNs at once, from the Windows tray. [Releases](https://github.com/mancubus-lab/app-vpn-launcher-releases/releases)
+- **TriggyApp**: a lightweight Android app that forwards filtered SMS and notifications to Telegram. [Signed releases](https://github.com/mancubus-lab/app-triggy-releases/releases)
 
 ## In the lab
 
